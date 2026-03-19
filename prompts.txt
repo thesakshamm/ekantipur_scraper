@@ -1,0 +1,63 @@
+-how to select <div class="category> with playwright
+-code for scrolling the webpage
+
+-generate code for python and do i have to load the website everytime before testing or is there a way so i don't have to repeat all the steps everytime for testing something
+-i have not used await in my code, is it necessary
+
+-i need title, image url, category and author names. it is inside <div class = category), class = author_name, class = category_image. how do i select them
+
+-<div class="category"><div class="category-inner-wrapper"><div class="category-description"><h2><a href="https://ekantipur.com/entertainment/2026/03/18/a-sequel-to-malamal-weekly-is-in-the-works-after-20-years-with-a-new-director-29-14.html">२० वर्षपछि ‘मालामाल विक्ली’को सिक्वेल बन्दै, फेरिए निर्देशक</a></h2><div class="author-name"><p><a href="https://ekantipur.com/author/author-12165">कान्तिपुर संवाददाता</a></p> </div><p>२० वर्षपछि चर्चित कमेडी फिल्म ‘मालामाल विक्ली’ को दोस्रो भाग बन्ने निश्चित भएको छ, यसपटक प्रियदर्शनले निर्देशन नगर्ने भएका छन्&nbsp;।</p><div class="time-wrapper"><span>2 MINS READ</span></div></div><div class="category-image"><a href="https://ekantipur.com/entertainment/2026/03/18/a-sequel-to-malamal-weekly-is-in-the-works-after-20-years-with-a-new-director-29-14.html"><figure><img class="loaded" alt="A sequel to 'Malamal Weekly' is in the works after 20 years, with a new director" src="https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/malamal-1832026094217-1000x0.jpg&amp;w=701&amp;h=0"></figure></a></div></div></div>
+
+-what format is needed for json dump to put the data of list
+
+-@scraper.py (26-30) 
+
+-i have the data to be put in json format in a list, what is recommended format. 
+    this is the recommended format'''{
+    "entertainment_news": [
+    {
+    "title": "Article headline here",
+    "image_url": "https://...",
+    "category": "मनो रञ्जन",
+    "author": "Author Name"
+    },
+    {
+    "title": "Second article headline",
+    "image_url": "https://...",
+    "category": "बलि उड",
+    "author": null
+    }
+    ],
+-could pandas be used to first create dataframe and then dump to json
+
+-how to get image link form <a href = link>
+
+-i also have to extract cartoon which is down in the homepage. so should i click the back button to go to homepage or should i close the browser and  again go to the homepage
+
+-to go to entertainment section i have used text , is it a good practise or should i use the selector
+
+-गजब छ बा! - अविन now i want to keep the thing before - as title and after- as author. give me logic
+
+-{
+    "entertainment_news": [
+    {
+    "title": "Article headline here",
+    "image_url": "https://...",
+    "category": "मनो रञ्जन",
+    "author": "Author Name"
+    },
+    {
+    "title": "Second article headline",
+    "image_url": "https://...",
+    "category": "बलि उड",
+    "author": null
+    }
+
+    i want the things in this format . i have lists of author_names, image_urls,  article_titles and sinlgular  cartoon_url, cartoon_title and cartoon_author
+    ],
+    "cartoon_of_the_day": {
+    "title": "Cartoon title",
+    "image_url": "https://...",
+    "author": "Cartoonist Name"
+    }
+    }

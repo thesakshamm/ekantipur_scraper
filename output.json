@@ -1,0 +1,39 @@
+{
+  "entertainment_news": [
+    {
+      "title": "गीतका गहिराइ र अर्थ खोज्दै सुरज",
+      "image_url": "https://ekantipur.com/entertainment/2026/03/18/it-is-a-habit-to-look-deeply-suraj-subedi-55-30.html",
+      "category": "मनोरञ्जन",
+      "author": "रीना मोक्तान"
+    },
+    {
+      "title": "२० वर्षपछि ‘मालामाल विक्ली’को सिक्वेल बन्दै, फेरिए निर्देशक",
+      "image_url": "https://ekantipur.com/entertainment/2026/03/18/a-sequel-to-malamal-weekly-is-in-the-works-after-20-years-with-a-new-director-29-14.html",
+      "category": "मनोरञ्जन",
+      "author": "null"
+    },
+    {
+      "title": "सलमानको फिल्म ‘ब्याटल अफ गलवान’को नाम फेरियो, राखियो ‘मातृभूमि’",
+      "image_url": "https://ekantipur.com/entertainment/2026/03/18/salman-khans-film-battle-of-galwan-renamed-to-matribhumi-03-16.html",
+      "category": "मनोरञ्जन",
+      "author": "null"
+    },
+    {
+      "title": "अस्करपछि बर्गरको चर्चा",
+      "image_url": "https://ekantipur.com/entertainment/2026/03/17/burgers-are-the-talk-of-the-town-after-winning-the-oscar-58-15.html",
+      "category": "मनोरञ्जन",
+      "author": "null"
+    },
+    {
+      "title": "२१ दिनमा सकियो ‘कार्की साइँला’को छायांकन",
+      "image_url": "https://ekantipur.com/entertainment/2026/03/17/the-shooting-of-karki-saila-was-completed-in-21-days-24-28.html",
+      "category": "मनोरञ्जन",
+      "author": "null"
+    }
+  ],
+  "cartoon_of_the_day": {
+    "title": "गजब छ बा!",
+    "image_url": "https://ekantipur.com/assets/images/kantipur-logo.svg",
+    "author": "अविन"
+  }
+}
