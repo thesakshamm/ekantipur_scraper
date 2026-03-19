@@ -4,8 +4,6 @@
 # ☐ Cartoon of the Day data is complete
 
 #class = "category-description -> h2 -> a"
-
-import pandas as pd
 from playwright.sync_api import sync_playwright
 
 with sync_playwright() as p:
@@ -46,10 +44,10 @@ with sync_playwright() as p:
 
     
 
-    data = {"title": article_titles,
-            "author": author_names,
-            "image_url": image_urls}
-    entertainment_df = pd.DataFrame(data)
+    #data = {"title": article_titles,
+           # "author": author_names,
+           # "image_url": image_urls}
+    #entertainment_df = pd.DataFrame(data)
 
     page.goto("https://ekantipur.com/")
     page.wait_for_load_state("domcontentloaded")
